@@ -44,6 +44,7 @@ sist_endret: 2026-11-04
 - **Avvist overalt:** samme person kan bli avvist i rekruttering, kreditt og saksbehandling fordi systemene bygger på de samme modellene og gjør samme feil [K0239] [K0238].
 - **Klageinstansen som kopi:** bruker første- og andreinstans samme verktøy, gir klagen ingen reell ny vurdering ([[RET-09]]).
 - **Det juridiske gjennomsnittet:** mindretallssyn forsvinner når alle tolker loven med samme modell ([[RET-13]], avsnitt H).
+- **Begge parter med samme modell:** gjennomsnittsargumentet blir gratis for alle, men fordelen går til den som har råd til mer enn gjennomsnittet ([[RET-11]], avsnitt C).
 
 ### F Samme feil overalt på en gang
 

@@ -4,7 +4,7 @@ tittel: Et todelt rettssystem
 del: Del III – Rettsstat og forvaltning
 status: kandidat
 risikotype: ikke vurdert
-sist_endret: 2026-10-20
+sist_endret: 2026-11-17
 ---
 
 # RET-11 Et todelt rettssystem
@@ -37,6 +37,9 @@ sist_endret: 2026-10-20
 - **Ubalansen finnes allerede:** selskaper og ressurssterke har bedre advokater og flere timer.
 - **Den kan øke:** banker, forsikringsselskaper, utleiere og staten får KI-verktøy som håndterer tvister i stor skala, mens den enkelte har en gratis chatbot.
 - **Den kan minske:** hvis kvalitetssikrede, standardiserte systemer er lovlige og tilgjengelige for alle, kan de jevne ut forskjellen.
+- **Partslikhet:** etter EMDs praksis krever EMK art. 6 [K0128] at hver part får en rimelig mulighet til å legge fram saken sin uten å stilles vesentlig dårligere enn motparten (sjekk; belegg i EMD-praksis må føres inn). Spørsmålet blir skarpere når staten er motpart, med egne KI-verktøy, egne data og tilgang til betalte rettsdatabaser.
+- **Ubalansen ligger i dataene, ikke bare i modellen:** lover og forskrifter er åpne, men mye rettspraksis ligger bak betalingsmur ([[RET-13]], avsnitt E). Samme modell hjelper lite hvis bare den ene parten kan koble den til de betalte databasene.
+- **Utjevning og monokultur på en gang:** har begge parter samme modell, finner de de samme dommene og de samme motargumentene. Gjennomsnittsargumentet blir gratis for alle. Fordelen går da til den som har råd til det som ikke er gjennomsnittlig, en erfaren advokat som tenker annerledes. Ulikheten forsvinner ikke, den flytter seg ([[TVG-06]]; [[RET-13]], avsnitt H).
 - **Avgjørende er hvem som eier og godkjenner systemene** – ikke om de finnes.
 
 ### D Flommen – maskin mot maskin

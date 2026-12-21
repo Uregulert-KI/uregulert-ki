@@ -45,7 +45,7 @@ sist_endret: 2026-10-24
 ### E Hvilken rett har modellen lært?
 
 - **Modellene er trent mest på amerikansk rett og rettskultur**, der dommer er den viktigste rettskilden. Norsk juridisk metode vekter forarbeider, rettspraksis og reelle hensyn annerledes.
-- **Mye norsk rettspraksis er ikke fritt tilgjengelig** [K0912] (sjekk).
+- **Mye norsk rettspraksis er ikke fritt tilgjengelig** [K0912] (sjekk). Det er også et spørsmål om likhet: den som har tilgang til de betalte databasene, får bedre svar fra samme modell ([[RET-11]], avsnitt C).
 - **Følgen:** modellen tolker norsk rett ut fra et ufullstendig, gammelt eller utenlandsk grunnlag – med full selvsikkerhet.
 
 ### F Loven fryses ved treningsdatoen
